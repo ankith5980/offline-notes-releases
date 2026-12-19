@@ -19,6 +19,23 @@
 
 OffNote is a notes app that keeps everything on your phone. There is no account to create, nothing is uploaded to the cloud, and it works without an internet connection. If you also use OffNote on your computer, your notes can sync between your own devices directly over your Wi-Fi, still without any cloud. Write notes, make checklists, sketch drawings, attach photos and files, set reminders, and lock the app or individual folders behind a PIN or your fingerprint.
 
+## What's new in 4.4.1
+
+- **Move rows and columns in a table.** Tap a cell and a small handle appears beside its row and above its column. Drag a handle to move the row or column where you want it, or tap it for **Move Up / Down** (**Left / Right**), insert, delete and, for a column, alignment. On a keyboard, **Alt+↑ / ↓** moves the row you're in and **Alt+← / →** moves the column. The heading row stays at the top.
+- **Sort a table by any column.** Tap the column's handle and choose **Sort A → Z** or **Z → A**. Numbers and prices are sorted by their value (₹9.50 before ₹40 before ₹120), names alphabetically, and empty cells go last. **Undo** in the message puts the rows back.
+- **The arrow keys move between table cells.** **←** and **→** go through the letters of a cell, then on to the next cell (and the next row); **↑** and **↓** go to the cell above or below. From the first row **↑** goes back to your text above the table, and **↓** from the last row starts a new line under it. **Tab** and **Shift+Tab** go cell by cell; **Tab** in the last cell adds a row. The arrow keys also go from the title into the note and between text, toggles and tables.
+- **Find and Replace.** In Find, the arrow at its start (or **Ctrl+H** on Windows, or **⋮ → Find and Replace**) shows a second box: **Replace** changes the match you're on and goes to the next one, **All** changes every match, with **Undo**. **ab** finds whole words only. Find no longer matches the hidden formatting symbols, so replacing never breaks your bold or underlined text.
+- **New tools in the formatting bar.** On Windows they fill the free space at the end of the bar's first row (what doesn't fit is under **⋯ More tools**); on the phone they're at the end of the bar:
+  - **Special characters:** arrows, ticks and crosses, maths signs, currency symbols (₹, €, £ …), stars and quotes, with the ones you used last at the top.
+  - **Change case:** Sentence case, lowercase, UPPERCASE or Capitalize Each Word for the selected text (or the word you're in). **Ctrl+Shift+U** goes through them.
+  - **Move line up / down** (**Alt+↑ / ↓**) and **Duplicate line** (**Ctrl+D**). Numbered lists are renumbered.
+  - **Sort lines:** sorts the selected lines, or the whole list you're in, A → Z or Z → A; sub-items stay with their item.
+  - **Calculate:** select a sum like `12 × 4 + 3` (or type it and leave the cursor after it) and tap **Calculate** to get `= 51`. Select lines that end in amounts to add a **Total** line under them.
+- **Pictures shared to OffNote are always saved.** When OffNote was kept running in the background (it is while it's connected to your other devices), sharing pictures from the Gallery and tapping **Save** could do nothing: the note wasn't made. Now **Save** saves every time, and a short message ("Saved as a new note in OffNote") shows over the app you go back to, so you know it worked. If a shared picture can't be read (the other app took it back, or it was deleted), OffNote now says so instead of doing nothing. A second share that comes while the first one's sheet is still open is shown right after it, and **HEIC** photos (the camera's "high efficiency" setting) go into the note as JPEG pictures, so they show on Windows too.
+- **Move through task lists with the keyboard.** **↑** and **↓** go from task to task (and to the list's name), into a list from the text above or below it, and out the other side; **←** at the start of a task and **→** at its end go on to the task before or after. **Backspace** at the start of a task joins it to the one above, **Delete** at its end brings the next one up, **Alt+↑ / ↓** moves the task, **Ctrl+Enter** ticks it, and **Enter** on an empty last task ends the list and moves you on below it.
+- **"Connected" only when it really is.** Opening OffNote again (or waking your computer) could still say **Connected to …** a device that had gone (switched off, asleep, off the Wi-Fi) for a minute or more. Now OffNote checks the connection as it comes back and says **Waiting for …** until the other device answers. A connection that goes quiet is noticed sooner, and the **Connected to …** message only appears once the connection is really up. Pairing a device again (for example after reinstalling OffNote on it) now connects straight away, instead of showing **Waiting for …** for a minute or two.
+- **Smaller fixes:** the highlight on a match at the end of a list or heading line is as wide as the word, and tapping from one table cell to another always moves its handles.
+
 ## What's new in 4.4.0
 
 - **File Drop: send anything between your phone and your computer.** Files, photos, videos, GIFs, voice recordings, what you copied (text or a picture) and typed text go straight to your other paired device over your Wi-Fi, encrypted, with no cloud and no account. Big files go on from where they stopped if the Wi-Fi drops or OffNote closes, and every file is checked to arrive exactly as it was sent. On the other device it waits in File Drop until you open it, save it (Gallery, Downloads or a folder you pick), copy it, share it or put it into a note. Send from the File Drop screen, from **Share → OffNote → Send** in any app, from a note's photos, files and voice notes, or on Windows by dragging files onto File Drop or pressing **Ctrl+V**. See [File Drop](#file-drop).
@@ -456,7 +473,31 @@ While writing in a note:
 | **Ctrl+Z** / **Ctrl+Y** | Undo / redo |
 | **Ctrl+Shift+D** | Start or stop dictation |
 | **Ctrl+F** | Find in the note (**Enter** / **F3**: next match, **Shift+Enter** / **Shift+F3**: previous, **Esc**: close) |
+| **Ctrl+H** | Find and replace (**Ctrl+Alt+Enter**: replace every match) |
+| **Alt+↑** / **Alt+↓** | Move the line up / down (in a table: move the row) |
+| **Ctrl+D** | Duplicate the line |
+| **Ctrl+Shift+U** | lowercase → UPPERCASE → Capitalize Each Word |
+
+In a table:
+
+| Keys | What it does |
+|---|---|
+| **←** / **→** / **↑** / **↓** | Through the letters, then on to the next cell |
+| **Tab** / **Shift+Tab** | Next / previous cell (**Tab** in the last cell adds a row) |
+| **Alt+↑** / **Alt+↓** | Move the row up / down |
+| **Alt+←** / **Alt+→** | Move the column left / right |
 | **Home** / **End** | Start / end of the line (**Shift**: select to it; **Ctrl**: start / end of the text) |
+
+In a task list:
+
+| Keys | What it does |
+|---|---|
+| **↑** / **↓** | The task above / below (then on to the text around the list) |
+| **←** / **→** | Through the letters, then on to the task before / after |
+| **Backspace** / **Delete** | At the start: join the task to the one above / at the end: bring the next one up |
+| **Alt+↑** / **Alt+↓** | Move the task up / down |
+| **Ctrl+Enter** | Tick or untick the task |
+| **Enter** | Next task (on an empty last task: end the list) |
 
 On the drawing board:
 
@@ -705,8 +746,11 @@ The drawing board is endless in every direction, with faint dots so you can see 
 
 ### Tables
 - **Add a table:** put the cursor where the table should go and tap the **table** button in the formatting toolbar (or **⋮ → Add Table**). A table with three columns starts there, with the cursor in its first cell. If the cursor was in the middle of your text, the text is split around the table.
-- **Type in the cells:** tap a cell. **Enter** goes to the cell below (from the last row it adds a new row); on a keyboard, **Tab** goes to the next cell. Cells can be **bold**, *italic*, have [[links]] and so on, like the rest of your text. The first row is the table's heading.
-- **Rows and columns:** tap **+ Row** or **+ Column** under the table. The **⋯** button has Insert Row Above/Below, Delete Row, Insert Column Left/Right, Delete Column, and Align Left / Centre / Right for the column you're in.
+- **Type in the cells:** tap a cell. **Enter** goes to the cell below (from the last row it adds a new row). Cells can be **bold**, *italic*, have [[links]] and so on, like the rest of your text. The first row is the table's heading.
+- **Move around with the keyboard:** **←** / **→** go through a cell's letters and then on to the next cell (at the end of a row, the next row); **↑** / **↓** go to the cell above or below. **↑** in the first row goes back to the text above the table and **↓** in the last row to the text below (a new line is started there if there's none). **Tab** / **Shift+Tab** go to the next / previous cell, and **Tab** in the last cell adds a row.
+- **Rows and columns:** tap **+ Row** or **+ Column** under the table. The **⋯** button has Insert Row Above/Below, Move Row Up/Down, Delete Row, Insert Column Left/Right, Move Column Left/Right, Delete Column, Sort and Align Left / Centre / Right for the cell you're in.
+- **Move a row or column:** tap a cell and a handle appears beside its row and above its column (on Windows, also when you point at a cell). **Drag the handle** up or down (or sideways for a column): a line shows where it will go. Or **tap the handle** for its menu. On a keyboard: **Alt+↑ / ↓** moves the row, **Alt+← / →** the column. The heading row always stays first.
+- **Sort the rows:** tap a column's handle → **Sort A → Z** or **Sort Z → A**. Numbers, prices, percentages and amounts with units are sorted by value, words alphabetically ("Item 2" before "Item 10"), and empty cells go last. Tap **Undo** in the message to put them back as they were.
 - **Move or delete the table:** use its handle (⋮⋮) on the left, like any block.
 - Wide tables scroll sideways. A Markdown table you type or import into ordinary text is shown in a fixed-width font so its columns line up, and comes out as a real table in HTML and PDF exports.
 
@@ -759,13 +803,13 @@ Save something from another app without opening OffNote first:
    - **New note**, and a **folder** for it (locked folders aren't offered).
    - **Today**: added at the end of today's note (made if there isn't one yet).
    - **A note**: type part of its name and tap it; it's added at the end of that note.
-4. Tap **Save** to keep it and go straight back to the app you were in, or **Save & open** to open the note.
+4. Tap **Save** to keep it and go straight back to the app you were in (a short message there says where it was saved), or **Save & open** to open the note.
 
 To change a shared file's format instead (a HEIC photo into a JPEG, a PDF into Word…), tap **Convert**: see [File Converter](#file-converter).
 
 To send what you shared to your computer (or your phone) instead, tap **Send**: see [File Drop](#file-drop). Big shares (a long video) take a moment to get ready: OffNote shows how far it is, and **Cancel** stops it.
 
-A web link becomes a tidy link with its title; pictures go into the note, other files are attached. A single **PDF** can instead be **read into the note** (its text, tables and pictures, as with [Import a PDF](#import-a-pdf)). On the phone up to 200 files (4 GB) can be shared at once; OffNote stops before your phone runs out of room.
+A web link becomes a tidy link with its title; pictures go into the note (a HEIC photo as a JPEG), other files are attached. A single **PDF** can instead be **read into the note** (its text, tables and pictures, as with [Import a PDF](#import-a-pdf)). On the phone up to 200 files (4 GB) can be shared at once; OffNote stops before your phone runs out of room.
 
 **On Windows:** select files in File Explorer, right-click → **Send to → OffNote** (on Windows 11, **Show more options** first). OffNote comes to the front with the same choices.
 
@@ -774,6 +818,7 @@ A web link becomes a tidy link with its title; pictures go into the note, other 
 - **Name a list:** the cursor starts in the new list's name field; type a name and press **Enter** to jump to its first task. Tap the name any time to change it. A list without a name is shown as "Tasks".
 - **Add tasks:** type a task and press **Enter** on the keyboard to start the next one; the keyboard stays open. Each task starts with a capital letter, and long tasks wrap onto more lines. You can also tap **Add task** under a list.
 - **Reorder or remove tasks:** drag the handle on the left to reorder, and tap **×** to delete a task.
+- **With a keyboard** (a Bluetooth keyboard on the phone, or on Windows): **↑ / ↓** go from task to task, from the list's name to its first task, and on to the text above or below the list; **←** at the start of a task and **→** at its end go to the task before or after. **Backspace** at the start of a task joins it to the task above; **Delete** at the end of a task brings the next one up. **Alt+↑ / ↓** moves the task you're in, **Ctrl+Enter** ticks or unticks it, and **Enter** on an empty last task ends the list (the empty task goes) and moves you on below it.
 - **Delete a list:** tap the **bin** icon next to its name. If it still has tasks, you'll be asked first.
 - **Progress:** inside the note, each list shows how many of its tasks are done (for example **2 of 5 done**) with a progress bar. On the home screen and in folders, the note's card shows the **percentage** of all its tasks that are done (for example **40%**).
 
@@ -806,7 +851,18 @@ To find a word inside the note you have open, tap **⋮ → Find in Note** (on W
 - Tap **↓** (or press **Enter**) for the next match and **↑** for the previous one; the note scrolls to each. After the last match it starts again from the top.
 - **Aa** finds only matches with the same upper and lower case.
 - It looks through the title, the text, task list names and tasks, code, and the text read from the note's photos and scans (boxed on the picture). It works in Read mode too, and the matches update as you type in the note.
+- **ab** finds whole words only ("salt" but not "salty").
 - Close it with **✕**, the **Back** button or **Esc**. With a keyboard, select a word in the note and press **Ctrl+F** to find that word straight away.
+- **Replace:** tap the arrow at the start of the search bar (or **⋮ → Find and Replace**, or **Ctrl+H** on Windows) and type what to put instead. **Replace** changes the match you're on and moves to the next one; **All** changes every match in the note at once (**Ctrl+Alt+Enter** on Windows), and the message has **Undo**. Formatting around the words is kept. Replace isn't offered in Read mode.
+
+### Formatting bar tools
+At the end of the formatting bar on the phone, and filling the free space at the end of its first row on Windows (tools that don't fit are under **⋯ More tools**):
+- **Find and Replace** (see [Find in a note](#find-in-a-note)).
+- **Special characters:** pick a kind (arrows, marks, maths, money, symbols, quotes) and tap a character to put it at the cursor. The ones you used last are at the top.
+- **Aa Change case:** Sentence case, lowercase, UPPERCASE or Capitalize Each Word, for the selection or the word the cursor is in. Formatting is kept. **Ctrl+Shift+U** goes lowercase → UPPERCASE → Capitalize Each Word.
+- **Move line up / down:** moves the line you're on (or the selected lines) one line up or down (**Alt+↑ / ↓**). **Duplicate line** puts a copy under it (**Ctrl+D**). Numbered lists stay numbered in order.
+- **Sort lines:** A → Z or Z → A, for the selected lines or, with just the cursor, the list or paragraph it's in. Numbers sort by value, and a list item's sub-items move with it.
+- **Calculate:** works out the sum you select, or the one just before the cursor, and writes the answer after it: `12 × 4 + 3` becomes `12 × 4 + 3 = 51`. It understands + − × ÷, brackets, powers (^), percentages ("15% of 200") and amounts like ₹1,250. Select lines that end in numbers (a shopping list with prices, say) and it adds a **Total:** line under them.
 
 ### Text in pictures
 OffNote reads the text in your photos, whiteboard shots, scanned pages and pasted pictures, so you can search for it. It happens by itself in the background, on your phone or PC, without internet: new pictures are read a moment after you add them, and the pictures you already had are read once after updating. On the phone it only reads while OffNote is open.
@@ -860,6 +916,7 @@ If App Lock is on, pairing asks for your PIN first, so nobody can add their own 
 - Changes show up on the other device within a second or two. If a note is open there, it updates in place (you'll see "Updated from ..."); if you're typing in it at that moment, the update waits until you pause.
 - **On the phone**, a notification "Connected to ..." keeps the connection open while OffNote is in the background; it has a **Disconnect** button. Some phones (OPPO, Realme, Xiaomi, Vivo, OnePlus, Samsung) still close apps in the background: if syncing stops while OffNote isn't open, tap **Battery settings** on the Sync Devices screen and allow OffNote to run without restrictions.
 - **On Windows**, closing the window keeps OffNote in the tray, still connected. Choosing **Quit** disconnects until you start OffNote again.
+- **Connected** means the other device answered just now. When you come back to OffNote (or wake your computer) it checks again first; if the other device has gone (switched off, asleep, off the Wi-Fi), OffNote says **Waiting for …** within a few seconds and connects again by itself when it's back.
 
 ### Disconnect, connect again, unpair
 - **Disconnect** (on either device) stops syncing on both until you press **Connect** on either one. Changes made meanwhile sync when you reconnect.
