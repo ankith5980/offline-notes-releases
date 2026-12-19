@@ -19,6 +19,12 @@
 
 OffNote is a notes app that keeps everything on your phone. There is no account to create, nothing is uploaded to the cloud, and it works without an internet connection. If you also use OffNote on your computer, your notes can sync between your own devices directly over your Wi-Fi, still without any cloud. Write notes, make checklists, sketch drawings, attach photos and files, set reminders, and lock the app or individual folders behind a PIN or your fingerprint.
 
+## What's new in 4.4.2
+
+- **The formatting bar on Windows fits any window.** It used to keep each group of buttons together, so whenever the next group didn't fit, the rest of the row stayed empty, and in a narrow note one button (Clear formatting) could end up alone on a row. Now the bar uses as few rows as its buttons need and fills every row from edge to edge: a group carries on to the next row only when that saves a row, and never leaves one button on its own. In a narrow note it takes a row or two less than before, so you see more of your note.
+- **The tools end the bar on Windows too**, as on the phone, and fill whatever room the last row leaves. When there's room to spare, they show their names beside the icons (**Replace**, **Symbols**, **Case**, **Line up** …), and in a wide window the whole bar fits on one row.
+- **Smaller fix:** under **Sync Devices** (in Settings and in the phone's menu) the connection status now sits under the name, instead of in the middle.
+
 ## What's new in 4.4.1
 
 - **Move rows and columns in a table.** Tap a cell and a small handle appears beside its row and above its column. Drag a handle to move the row or column where you want it, or tap it for **Move Up / Down** (**Left / Right**), insert, delete and, for a column, alignment. On a keyboard, **Alt+↑ / ↓** moves the row you're in and **Alt+← / →** moves the column. The heading row stays at the top.
@@ -856,7 +862,7 @@ To find a word inside the note you have open, tap **⋮ → Find in Note** (on W
 - **Replace:** tap the arrow at the start of the search bar (or **⋮ → Find and Replace**, or **Ctrl+H** on Windows) and type what to put instead. **Replace** changes the match you're on and moves to the next one; **All** changes every match in the note at once (**Ctrl+Alt+Enter** on Windows), and the message has **Undo**. Formatting around the words is kept. Replace isn't offered in Read mode.
 
 ### Formatting bar tools
-At the end of the formatting bar on the phone, and filling the free space at the end of its first row on Windows (tools that don't fit are under **⋯ More tools**):
+At the end of the formatting bar, on the phone and on Windows. On Windows they fill the room its last row leaves, with their names beside them when there's space; tools that don't fit are under **⋯ More tools**:
 - **Find and Replace** (see [Find in a note](#find-in-a-note)).
 - **Special characters:** pick a kind (arrows, marks, maths, money, symbols, quotes) and tap a character to put it at the cursor. The ones you used last are at the top.
 - **Aa Change case:** Sentence case, lowercase, UPPERCASE or Capitalize Each Word, for the selection or the word the cursor is in. Formatting is kept. **Ctrl+Shift+U** goes lowercase → UPPERCASE → Capitalize Each Word.
