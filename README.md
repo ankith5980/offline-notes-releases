@@ -19,6 +19,10 @@
 
 OffNote is a notes app that keeps everything on your phone. There is no account to create, nothing is uploaded to the cloud, and it works without an internet connection. If you also use OffNote on your computer, your notes can sync between your own devices directly over your Wi-Fi, still without any cloud. Write notes, make checklists, sketch drawings, attach photos and files, set reminders, and lock the app or individual folders behind a PIN or your fingerprint.
 
+## What's new in 4.4.3
+
+- **No more white window after closing OffNote on Windows.** Closing OffNote while your passwords were open could leave a blank white window on the screen until you quit OffNote from the tray. Now the window goes away as it should, and OffNote waits in the tray with your passwords locked.
+
 ## What's new in 4.4.2
 
 - **The formatting bar on Windows fits any window.** It used to keep each group of buttons together, so whenever the next group didn't fit, the rest of the row stayed empty, and in a narrow note one button (Clear formatting) could end up alone on a row. Now the bar uses as few rows as its buttons need and fills every row from edge to edge: a group carries on to the next row only when that saves a row, and never leaves one button on its own. In a narrow note it takes a row or two less than before, so you see more of your note.
