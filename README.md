@@ -19,6 +19,16 @@
 
 OffNote is a notes app that keeps everything on your phone. There is no account to create, nothing is uploaded to the cloud, and it works without an internet connection. If you also use OffNote on your computer, your notes can sync between your own devices directly over your Wi-Fi, still without any cloud. Write notes, make checklists, sketch drawings, attach photos and files, set reminders, and lock the app or individual folders behind a PIN or your fingerprint.
 
+## What's new in 4.5.0
+
+- **OffNote keeps up with a lot of notes.** Your notes used to be read again one by one after every change, so with a few hundred of them the phone was busy for almost two seconds each time you closed a note or a sync came in. Now they're read together, more than twenty times faster, so the list is up to date almost at once.
+- **Fewer stutters.** On the phone, scrolling your notes and search results, switching between Pinned, Favorites and the other filters, changing the layout and opening notes are all smoother. A long note opens with what fits on the screen and prepares the rest right after, instead of holding up the whole page.
+- **Windows answers faster everywhere.** Each click, page and letter typed in search made OffNote count all your notes again for the sidebar. It now counts them only when something has changed, so opening a note, switching between folders and pages, and searching no longer hitch.
+- **Less work at rest.** A title too long for its card now scrolls past twice and then rests, instead of moving for as long as the list is open. Once it rests, OffNote draws nothing until you touch it, which is easier on your battery.
+- **A clearer sense of depth.** Cards rest on the page with a soft shadow. What opens on top (menus, the + New panel, the command palette, messages) shares one clean surface, edge and shadow, in light and dark. On Windows, a card rises a little under the pointer.
+- **Menus are tidier.** Every menu has the same rounded shape and opens quickly. On Windows their rows are closer together, so long menus such as a note's **⋮** need less scrolling.
+- **Small things you'll feel.** Filters respond to your press and fade to the new notes instead of jumping. On the phone, ticking a task and swiping a note far enough to archive it give a light tap. Pages that load at once no longer flash a spinner. On Windows, tooltips wait until you stop on a button.
+
 ## What's new in 4.4.3
 
 - **No more white window after closing OffNote on Windows.** Closing OffNote while your passwords were open could leave a blank white window on the screen until you quit OffNote from the tray. Now the window goes away as it should, and OffNote waits in the tray with your passwords locked.
